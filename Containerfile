@@ -4,7 +4,7 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-FROM ghcr.io/ublue-os/bazzite-nvidia-open:stable@sha256:d28ecaed4fd5feb374c309eddf947c00c4f7e435bfbf7470a96d122bcfdcdfc0
+FROM ghcr.io/ublue-os/bazzite-nvidia-open:stable@sha256:6a1534d33b474d4aeff9a7d58e5cea06ecd9ad6ab2cc4094af5c73b6940ed9e5
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
